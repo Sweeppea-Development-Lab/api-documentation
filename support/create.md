@@ -19,6 +19,8 @@ Creates a new support ticket for the authenticated user. Each ticket receives a 
 
 > **Note:** Only users with admin-level access can be assigned to tickets. Regular users are not eligible.
 
+**Notifications:** creating a ticket notifies the Sweeppea support team, emails the assigned admin (when `AssignTo` is given) and sends the account owner a confirmation with the case number, in the account's language — exactly like a ticket opened from the app. The confirmation is skipped when the account has app-related alerts turned off.
+
 ## Authentication
 
 This endpoint requires Bearer token authentication via the `Authorization` header.
