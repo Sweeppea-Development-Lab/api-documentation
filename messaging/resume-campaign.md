@@ -327,7 +327,7 @@ A `422` refusal lists every problem in `Data.Findings` as `{ Code, Message }`. P
 }
 ```
 
-Every `400` carries a `Help.ExpectedBody` block listing every accepted parameter. A disabled or hibernating account and an exhausted monthly API quota answer `403`; the per-minute limit answers `429` — see [Concurrency & Rate Limiting](../concurrency.md).
+Every `400` carries a `Help.ExpectedBody` block listing every accepted parameter. A disabled or hibernating account and an exhausted monthly API quota answer `403`; the per-minute limit answers `429` — see [Rate Limits & Retries](../concurrency.md).
 
 ## Notes
 

@@ -281,7 +281,7 @@ Three clients, one platform, one API key — all of them talk to this same REST 
 
 ## Advanced Topics
 
-- [Concurrency](concurrency.md) — Rate limits and concurrent request handling
+- [Rate Limits, Concurrency & Retries](concurrency.md) — Plan rate limit (150/min default), firewall (1,000/min per IP), 429 + Retry-After, parallel requests and retry code
 
 ---
 
