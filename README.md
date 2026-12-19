@@ -222,6 +222,7 @@ Three clients, one platform, one API key — all of them talk to this same REST 
 | [support/open](support/open.md) | POST | Fetch open tickets |
 | [support/closed](support/closed.md) | POST | Fetch closed tickets |
 | [support/single](support/single.md) | POST | Fetch a single ticket |
+| [support/add-note](support/add-note.md) | POST | Add a note to a ticket and notify everybody involved |
 | [support/update](support/update.md) | POST | Update a ticket |
 | [support/resolve](support/resolve.md) | POST | Resolve a ticket |
 | [support/delete](support/delete.md) | POST | Delete a ticket |

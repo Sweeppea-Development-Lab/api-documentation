@@ -1,6 +1,6 @@
 # Update Support Ticket
 
-Update an existing support ticket by modifying its title or description. Only open tickets owned by the authenticated user can be updated.
+Update an existing support ticket by modifying its title or description. Only open tickets owned by the authenticated user can be updated. To add a note to the conversation, use [Add Note to Ticket](add-note.md).
 
 ## Endpoint
 
@@ -144,15 +144,6 @@ print(response.json())
 }
 ```
 
-**403 Forbidden**
-
-```json
-{
-  "Response": false,
-  "Message": "You do not have permission to update this ticket"
-}
-```
-
 **404 Not Found**
 
 ```json
@@ -161,6 +152,8 @@ print(response.json())
   "Message": "Ticket not found"
 }
 ```
+
+A ticket that belongs to another account answers `404` too, exactly like a missing one.
 
 **500 Internal Server Error**
 
