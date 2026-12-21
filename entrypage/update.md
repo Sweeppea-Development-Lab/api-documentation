@@ -76,6 +76,7 @@ This endpoint requires Bearer token authentication via the `Authorization` heade
 | `EnableSweepstakesCountdown` | Boolean |  |
 | `EnableNumberOfParticipants` | Boolean |  |
 | `ShowSweeppeaBranding` | Boolean | White-label mode. `true` (default) shows the "Made with Sweeppea" link on the entry page and AMOE form. Setting it to `false` hides the branding and requires an active paid plan (returns `403` otherwise). |
+| `HeuristicTolerance` | String | From which spam score the platform acts — the score itself never changes. `low` (strict): during an attack entries from score 3 are quarantined, and a drawing that excludes spam leaves out scores 3-5. `moderate` (default; also used when the value is missing): quarantine from score 4, drawings leave out 3-5. `high` (permissive — in-person events, kiosks, radio, campuses, many people on one network): quarantine only score 5, drawings leave out 4-5. Lowercase only; any other value returns `400`. Lowering it never releases entries already quarantined. |
 | `EnableSocialWidget` | Boolean |  |
 | `FollowFacebookSwitch` | Boolean |  |
 | `FollowXSwitch` | Boolean |  |
